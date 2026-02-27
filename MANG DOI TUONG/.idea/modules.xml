@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/BAI3/BAI3.iml" filepath="$PROJECT_DIR$/BAI3/BAI3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DANH SACH DOI TUONG NHAN VIEN/DANH SACH DOI TUONG NHAN VIEN.iml" filepath="$PROJECT_DIR$/DANH SACH DOI TUONG NHAN VIEN/DANH SACH DOI TUONG NHAN VIEN.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DANH SACH DOI TUONG SINH VIEN 1/DANH SACH DOI TUONG SINH VIEN 1.iml" filepath="$PROJECT_DIR$/DANH SACH DOI TUONG SINH VIEN 1/DANH SACH DOI TUONG SINH VIEN 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DANH SACH DOI TUONG SINH VIEN 2/DANH SACH DOI TUONG SINH VIEN 2.iml" filepath="$PROJECT_DIR$/DANH SACH DOI TUONG SINH VIEN 2/DANH SACH DOI TUONG SINH VIEN 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DANH SACH DOI TUONG SINH VIEN 3/DANH SACH DOI TUONG SINH VIEN 3.iml" filepath="$PROJECT_DIR$/DANH SACH DOI TUONG SINH VIEN 3/DANH SACH DOI TUONG SINH VIEN 3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DANH SACH MAT HANG/DANH SACH MAT HANG.iml" filepath="$PROJECT_DIR$/DANH SACH MAT HANG/DANH SACH MAT HANG.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/MANG DOI TUONG.iml" filepath="$PROJECT_DIR$/.idea/MANG DOI TUONG.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SAP XEP DANH SACH NHAN VIEN/SAP XEP DANH SACH NHAN VIEN.iml" filepath="$PROJECT_DIR$/SAP XEP DANH SACH NHAN VIEN/SAP XEP DANH SACH NHAN VIEN.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SAP XEP THOI GIAN/SAP XEP THOI GIAN.iml" filepath="$PROJECT_DIR$/SAP XEP THOI GIAN/SAP XEP THOI GIAN.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TIM THU KHOA CUA KI THI/TIM THU KHOA CUA KI THI.iml" filepath="$PROJECT_DIR$/TIM THU KHOA CUA KI THI/TIM THU KHOA CUA KI THI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TINH GIO/TINH GIO.iml" filepath="$PROJECT_DIR$/TINH GIO/TINH GIO.iml" />
+    </modules>
+  </component>
+</project>

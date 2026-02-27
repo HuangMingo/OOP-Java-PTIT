@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b29d765b-77b0-4215-b7e0-cffe5c06191f" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="32yBgcnJ90m7wgDT5CLSeYVIeHB" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.BaiTap1.executor": "Run",
+    "Application.BaiTap4.executor": "Run",
+    "Application.ChuanHoaXauHoTenTrongFile.executor": "Run",
+    "Application.CopyFile.executor": "Run",
+    "Application.CopyFileNhiPhan.executor": "Run",
+    "Application.DocFileVanBan.executor": "Run",
+    "Application.LietKeTuKhacNhau.executor": "Run",
+    "Application.LoaiBoSoNguyen.executor": "Run",
+    "Application.SoKhacNhauTrongFile1.executor": "Run",
+    "Application.SoKhacNhauTrongFile2.executor": "Run",
+    "Application.SoKhongGiam.executor": "Run",
+    "Application.SoNguyenToLonNhatTrongFile.executor": "Run",
+    "Application.SoNguyenToTrongFileNhiPhan.executor": "Run",
+    "Application.TinhTong.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "D:/Documents/OOP JAVA/VAO RA FILE"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Documents\OOP JAVA\VAO RA FILE" />
+      <recent name="D:\Documents\OOP JAVA\VAO RA FILE\src" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b29d765b-77b0-4215-b7e0-cffe5c06191f" name="Changes" comment="" />
+      <created>1758383044314</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1758383044314</updated>
+    </task>
+    <servers />
+  </component>
+</project>

@@ -1,0 +1,17 @@
+<component name="libraryTable">
+  <library name="MANG DOI TUONG">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/TINH GIO.zip!/" />
+      <root url="jar://$PROJECT_DIR$/DANH SACH DOI TUONG NHAN VIEN.zip!/" />
+      <root url="jar://$PROJECT_DIR$/DANH SACH DOI TUONG SINH VIEN 1.zip!/" />
+      <root url="jar://$PROJECT_DIR$/DANH SACH DOI TUONG SINH VIEN 3.zip!/" />
+      <root url="jar://$PROJECT_DIR$/SAP XEP DANH SACH NHAN VIEN.zip!/" />
+      <root url="jar://$PROJECT_DIR$/DANH SACH MAT HANG.zip!/" />
+      <root url="jar://$PROJECT_DIR$/TIM THU KHOA CUA KI THI.zip!/" />
+      <root url="jar://$PROJECT_DIR$/DANH SACH DOI TUONG SINH VIEN 2.zip!/" />
+      <root url="jar://$PROJECT_DIR$/SAP XEP THOI GIAN.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

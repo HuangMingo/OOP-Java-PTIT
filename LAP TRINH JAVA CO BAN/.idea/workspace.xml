@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cacfd71e-4353-463a-b0d9-3c78abd1cac3" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="31C4sMPuV61iijGmmddf8e1quDr" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.BoiSoChungNhoNhat.executor": "Run",
+    "Application.CatDoi.executor": "Run",
+    "Application.ChuSo47.executor": "Run",
+    "Application.DanhSachCanh.executor": "Run",
+    "Application.DanhSachKe.executor": "Run",
+    "Application.DemSoLanXuatHien.executor": "Run",
+    "Application.Double.executor": "Run",
+    "Application.GcdLcm.executor": "Run",
+    "Application.GiaiPhuongTrinhBacNhat.executor": "Run",
+    "Application.GiaoCuaHaiDaySo.executor": "Run",
+    "Application.HinhChuNhat.executor": "Run",
+    "Application.HinhVuong.executor": "Run",
+    "Application.HopCua2Day.executor": "Run",
+    "Application.InsertionSort.executor": "Run",
+    "Application.J01005.executor": "Run",
+    "Application.J01010.executor": "Run",
+    "Application.KiemTraSoFibonaci.executor": "Run",
+    "Application.LcmCuaNSo.executor": "Run",
+    "Application.LiThuyet.executor": "Run",
+    "Application.MangDoiXung.executor": "Run",
+    "Application.PhanTichThuaSoNguyenTo.executor": "Run",
+    "Application.SapXepChon.executor": "Run",
+    "Application.SapXepDoiChoTrucTiep.executor": "Run",
+    "Application.SapXepNoiBot.executor": "Run",
+    "Application.SoChinhPhuong.executor": "Run",
+    "Application.SoKhongLienKe.executor": "Run",
+    "Application.SoLienKe.executor": "Run",
+    "Application.SoNguyenTo.executor": "Run",
+    "Application.SoTamPhan.executor": "Run",
+    "Application.TinhLuyThua.executor": "Run",
+    "Application.TinhSoFibonacci.executor": "Run",
+    "Application.TinhTongNSoNguyenDuongDauTien.executor": "Run",
+    "Application.TongGiaiThua.executor": "Run",
+    "Application.TongUocso1.executor": "Run",
+    "Application.UocSoNguyenToLonNhat.executor": "Run",
+    "Application.UocSochiaHetCho2.executor": "Run",
+    "Application.XauNhiPhan.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "D:/Documents/OOP JAVA/LAP TRINH JAVA CO BAN",
+    "settings.editor.selected.configurable": "editing.templates"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="XauKiTu" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cacfd71e-4353-463a-b0d9-3c78abd1cac3" name="Changes" comment="" />
+      <created>1755014926248</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755014926248</updated>
+    </task>
+    <servers />
+  </component>
+</project>

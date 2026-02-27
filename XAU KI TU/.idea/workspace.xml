@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d98946f6-42e6-4c8d-9824-d9048065fb62" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="31gMXSBqWklxyAindDfYqdAhlFH" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.BienSoDep.executor": "Run",
+    "Application.ChiaHetCho11.executor": "Run",
+    "Application.Chiahet.executor": "Run",
+    "Application.ChuanHoaCau.executor": "Run",
+    "Application.ChuanHoaXauHoTen2.executor": "Run",
+    "Application.ChuanHoaXauKiTu1.executor": "Run",
+    "Application.DanhDauChuCai.executor": "Run",
+    "Application.DaoTu.executor": "Run",
+    "Application.DiaChiEmail.executor": "Run",
+    "Application.DienThoaiCucGach.executor": "Run",
+    "Application.HieuSoNguyenLon.executor": "Run",
+    "Application.HieuSoNguyenLon2.executor": "Run",
+    "Application.LiThuyet.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.SoDep1.executor": "Run",
+    "Application.SoDep2.executor": "Run",
+    "Application.SoDep3.executor": "Run",
+    "Application.SoUuThe.executor": "Run",
+    "Application.TachDoiVaTinhTong.executor": "Run",
+    "Application.TapTuRiengCua2Xau.executor": "Run",
+    "Application.TongSoNguyenLon.executor": "Run",
+    "Application.UocSoChungLonNhatCuaSoNguyenLon.executor": "Run",
+    "Application.XauDoiXung.executor": "Run",
+    "Application.XuLiBietLap.executor": "Run",
+    "Application.non.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "D:/Documents/OOP JAVA/XAU KI TU",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d98946f6-42e6-4c8d-9824-d9048065fb62" name="Changes" comment="" />
+      <created>1755941301710</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755941301710</updated>
+    </task>
+    <servers />
+  </component>
+</project>

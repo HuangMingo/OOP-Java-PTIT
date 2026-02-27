@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2935552b-f4a1-4fbf-8341-6ce8c5de9c13" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/ DAYSO.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BANGDIEM.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DATA.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DATA1.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DATA2.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/GIANGVIEN.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/GIOCHUAN.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HD.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/KH.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/KHACHHANG.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MATRIX.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MH.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MONHOC.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ON TAP.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ONLINE.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SINHVIEN.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/STRING.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VANBAN.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CAPSOCOTONGBANGK.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CHUANHOADANHSACHSINHVIEN.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DAYCONTANGDAN.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DAYNGOACDUNGDAINHAT.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HOADON1/HoaDon.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HOADON1/J07019.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HOADON1/SanPham.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HOADON2/HoaDon.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HOADON2/KhachHang.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HOADON2/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HOADON2/MatHang.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HOPVAGIAOCUA2FILEVANBAN.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/IntVaLong.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J02009.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J02013.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J02017.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J02023.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J03011.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J03020.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J03022.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J04017/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J04017/Matrix.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J04020/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J04020/Pair.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J05051/Khachhang.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J05051/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J05055/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J05055/VanDongVien.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J05056/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J05056/VDV.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J07035/BangDiem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J07035/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J07035/MonHoc.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J07035/SinhVien.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J07036/BangDiem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J07036/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J07036/MonHoc.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J07036/SinhVien.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J070361/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J07047/KhachHang.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J07047/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J07047/Phong.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/J08011.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LUONGMUATRUNGBINH/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LUONGMUATRUNGBINH/Tram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LietKeVaDem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/NGUYENTOVATHUANNGHICH.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/RUTGONXAUKITU.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SAPXEPMATRAN.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SONGUYENTOTRONGFILENHIPHAN.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SOTHUANNGHICHTRONGFILE.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SinhVien.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SoKhacNhauTrongFile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SoKhacNhauTrongFile2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StringBuilder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/THOIGIANONLINELIENTUC.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/THONGKETUKHACNHAUTRONGFILENHIPHAN.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/TIMVITRIXAUCON.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/TINHGIOCHUAN.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/TINHTIENPHONG.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ThongkeTuKhacNhauTrongFile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ToanLopBa.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/XAUKHACNHAUDAINHAT.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/XULIVANBAN.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/danhsachsinhvien1/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/danhsachsinhvien1/SinhVien.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="36Epfmq20Ts26y8Fi5ZMsKHTmU9" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.CAPSOCOTONGBANGK.executor": "Run",
+    "Application.CHUANHOADANHSACHSINHVIEN.executor": "Run",
+    "Application.DAYNGOACDUNGDAINHAT.executor": "Run",
+    "Application.HOPVAGIAOCUA2FILEVANBAN.executor": "Run",
+    "Application.J02009.executor": "Run",
+    "Application.J02013.executor": "Run",
+    "Application.J02017.executor": "Run",
+    "Application.J02023.executor": "Run",
+    "Application.J03011.executor": "Run",
+    "Application.J03020.executor": "Run",
+    "Application.J03022.executor": "Run",
+    "Application.J07019.executor": "Run",
+    "Application.J08011.executor": "Run",
+    "Application.LietKeVaDem.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.NGUYENTOVATHUANNGHICH.executor": "Run",
+    "Application.RUTGONXAUKITU.executor": "Run",
+    "Application.SAPXEPMATRAN.executor": "Run",
+    "Application.SoKhacNhauTrongFile2.executor": "Run",
+    "Application.StringBuilder.executor": "Run",
+    "Application.THOIGIANONLINELIENTUC.executor": "Run",
+    "Application.THONGKETUKHACNHAUTRONGFILENHIPHAN.executor": "Run",
+    "Application.TIMVITRIXAUCON.executor": "Run",
+    "Application.TINHGIOCHUAN.executor": "Run",
+    "Application.TINHTIENPHONG.executor": "Run",
+    "Application.ThongkeTuKhacNhauTrongFile.executor": "Run",
+    "Application.ToanLopBa.executor": "Run",
+    "Application.XAUKHACNHAUDAINHAT.executor": "Run",
+    "Application.XULIVANBAN.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "settings.editor.selected.configurable": "editing.templates"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ADMINN\Documents\OOP JAVA\ON TAP" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2935552b-f4a1-4fbf-8341-6ce8c5de9c13" name="Changes" comment="" />
+      <created>1764581692150</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764581692150</updated>
+    </task>
+    <servers />
+  </component>
+</project>

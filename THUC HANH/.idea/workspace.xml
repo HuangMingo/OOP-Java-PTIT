@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="687d960b-2e0c-4b9f-874e-14a8d18fe786" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="32S4nfOwgHayWKziL5kMLbnvgwR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.B1.executor": "Run",
+    "Application.B2.executor": "Run",
+    "Application.B4.executor": "Run",
+    "Application.Bai1.executor": "Run",
+    "Application.Bai2.executor": "Run",
+    "Application.Bai4.executor": "Run",
+    "Application.Bai5.executor": "Run",
+    "Application.Bai7.executor": "Run",
+    "Application.DanhSTT.executor": "Run",
+    "Application.DaoTu.executor": "Run",
+    "Application.FileNhiPhan.executor": "Run",
+    "Application.KiemTraChiaHet.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.SapXep.executor": "Run",
+    "Application.SoNguyenThuy.executor": "Run",
+    "Application.TangDanGiamDAn.executor": "Run",
+    "Application.TongLap.executor": "Run",
+    "Application.TongVaTichKhacNhau.executor": "Run",
+    "Application.u.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "D:/Documents/OOP JAVA/THUC HANH",
+    "onboarding.tips.debug.path": "D:/Documents/OOP JAVA/THUC HANH/src/Main.java"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="687d960b-2e0c-4b9f-874e-14a8d18fe786" name="Changes" comment="" />
+      <created>1757400809012</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757400809012</updated>
+    </task>
+    <servers />
+  </component>
+</project>
